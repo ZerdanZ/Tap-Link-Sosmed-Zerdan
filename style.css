@@ -1,0 +1,60 @@
+body {
+    background-color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+/* Card Taplink Style */
+
+.card {
+    background-color: rgb(118, 115, 115);
+    color: white;
+    width: 350px;
+    padding: 20px;
+    margin: 40px auto;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 5px 10px white;
+}
+
+img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+.button-card a {
+  background-color: transparent;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  border: 1px solid black;
+  width: 250px;
+  text-decoration: none;
+}
+
+.button-card a:hover {
+    background-color: rgb(241, 241, 241);
+    color: black;
+    transition-duration: 1s;
+}
+
+a {
+    color: white;
+    background-color: transparent;
+    padding: 10px;
+    text-decoration: none;
+    border: 1px solid white;
+} 
+
+a:hover {
+    background: white;
+    color: black;
+    transition-duration: 1s;
+    border: 1px solid black;
+}
